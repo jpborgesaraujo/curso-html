@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clínica Saúde & Vida - Horário de Atendimento</title>
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+
+        body { font-family: Arial, sans-serif; }
+
+        .wrapper { display: flex; min-height: 100vh; }
+
+        .menu {
+            width: 200px;
+            background-color: #2c3e50;
+            color: white;
+            padding: 20px;
+        }
+
+        .menu h3 {
+            font-size: 14px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 15px;
+            color: #aaa;
+        }
+
+        .menu ul { list-style: none; }
+
+        .menu ul li { margin-bottom: 10px; }
+
+        .menu ul li a {
+            color: white;
+            text-decoration: none;
+            font-size: 15px;
+        }
+
+        .menu ul li a:hover { color: #3498db; }
+
+        .menu ul li a.active { color: #3498db; font-weight: bold; }
+
+        .main { flex: 1; display: flex; flex-direction: column; }
+
+        .header {
+            background-color: #2c3e50;
+            color: white;
+            text-align: center;
+            padding: 0;
+        }
+
+        .header img {
+            width: 100%;
+            max-height: 250px;
+            object-fit: cover;
+            display: block;
+        }
+
+        .header-text {
+            padding: 20px;
+            font-size: 28px;
+            font-weight: bold;
+        }
+
+        .content { flex: 1; padding: 30px; }
+
+        .content h2 {
+            color: #2c3e50;
+            border-bottom: 2px solid #3498db;
+            padding-bottom: 8px;
+            margin-bottom: 15px;
+        }
+
+        .content p {
+            line-height: 1.7;
+            margin-bottom: 20px;
+            color: #444;
+        }
+
+        table {
+            width: 100%;
+            max-width: 700px;
+            border-collapse: collapse;
+            margin-top: 10px;
+            font-size: 14px;
+        }
+
+        table caption {
+            font-size: 16px;
+            font-weight: bold;
+            margin-bottom: 10px;
+            color: #2c3e50;
+        }
+
+        table thead th {
+            background-color: #2c3e50;
+            color: white;
+            padding: 10px 15px;
+            text-align: left;
+        }
+
+        table tbody td {
+            padding: 10px 15px;
+            border-bottom: 1px solid #ddd;
+            color: #444;
+        }
+
+        table tbody tr:nth-child(even) {
+            background-color: #f1f1f1;
+        }
+
+        table tbody tr:hover {
+            background-color: #eaf4fb;
+        }
+
+        table tfoot td {
+            background-color: #ddd;
+            padding: 10px 15px;
+            font-style: italic;
+            color: #555;
+        }
+
+        .aviso {
+            background-color: #fff8e1;
+            border-left: 4px solid #f39c12;
+            padding: 12px 18px;
+            margin: 20px 0;
+            border-radius: 4px;
+            color: #555;
+        }
+
+        .footer {
+            background-color: #2c3e50;
+            color: #ccc;
+            padding: 15px;
+            text-align: center;
+            font-size: 13px;
+        }
+    </style>
+</head>
+<body>
+    <div class="wrapper">
+
+        <!-- Menu lateral padrão -->
+        <div class="menu">
+            <h3>Navegação</h3>
+            <ul>
+                <li><a href="index.html">Página Principal</a></li>
+                <li><a href="sobre.html">Sobre a Clínica</a></li>
+                <li><a href="horarios.html" class="active">Horário de Atendimento</a></li>
+                <li><a href="contato.html">Contato</a></li>
+            </ul>
+        </div>
+
+        <!-- Área principal -->
+        <div class="main">
+
+            <!-- Header com imagem -->
+            <div class="header">
+                <img src="img/header_horarios.jpg" alt="Horário de Atendimento">
+                <div class="header-text">Horário de Atendimento</div>
+            </div>
+
+            <!-- Conteúdo -->
+            <div class="content">
+
+                <h2>Nossos Serviços</h2>
+
+                <p>
+                    A Clínica Saúde &amp; Vida oferece atendimento de segunda-feira a sábado, com horários
+                    diferenciados por especialidade. Contamos com profissionais disponíveis em amplos
+                    horários para atender sua necessidade, incluindo atendimento em feriados para
+                    algumas especialidades.
+                </p>
+
+                <p>
+                    Para agendamento de consultas, entre em contato pelo telefone ou WhatsApp.
+                    <strong>Recomendamos agendamento prévio</strong> para garantir seu horário.
+                </p>
+
+                <div class="aviso">
+                    ⚠️ <strong>Atenção:</strong> Nos dias de feriado, o atendimento pode sofrer alterações.
+                    Confirme sua consulta com antecedência pelo (11) 99999-0000.
+                </div>
+
+                <h2>Tabela de Horários</h2>
+
+                <table summary="Tabela de horários de atendimento por especialidade">
+                    <caption>Horários por Especialidade</caption>
+                    <thead>
+                        <tr>
+                            <th title="Serviço oferecido">Serviços</th>
+                            <th title="Horário de segunda a sexta">Segunda a Sexta</th>
+                            <th title="Horário aos sábados">Sábados</th>
+                            <th title="Horário em feriados">Feriados</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>🩺 Clínica Geral</td>
+                            <td>08h - 19h</td>
+                            <td>08h - 14h</td>
+                            <td>08h - 14h</td>
+                        </tr>
+                        <tr>
+                            <td>🧠 Psicologia</td>
+                            <td>08h - 19h</td>
+                            <td>08h - 14h</td>
+                            <td>08h - 14h</td>
+                        </tr>
+                        <tr>
+                            <td>👶 Pediatria</td>
+                            <td>08h - 19h</td>
+                            <td>08h - 18h</td>
+                            <td>—</td>
+                        </tr>
+                        <tr>
+                            <td>👁️ Oftalmologia</td>
+                            <td>08h - 19h</td>
+                            <td>08h - 18h</td>
+                            <td>—</td>
+                        </tr>
+                    </tbody>
+                    <tfoot>
+                        <tr>
+                            <td colspan="4">* Horários sujeitos a alteração em datas especiais. Consulte-nos.</td>
+                        </tr>
+                    </tfoot>
+                </table>
+
+            </div>
+
+            <!-- Footer padrão -->
+            <div class="footer">
+                &copy; 2026 - Clínica Saúde &amp; Vida — Rua das Flores, 123 — São Paulo/SP — (11) 99999-0000
+            </div>
+
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clínica Saúde & Vida - Contato</title>
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+
+        body { font-family: Arial, sans-serif; }
+
+        .wrapper { display: flex; min-height: 100vh; }
+
+        .menu {
+            width: 200px;
+            background-color: #2c3e50;
+            color: white;
+            padding: 20px;
+        }
+
+        .menu h3 {
+            font-size: 14px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 15px;
+            color: #aaa;
+        }
+
+        .menu ul { list-style: none; }
+
+        .menu ul li { margin-bottom: 10px; }
+
+        .menu ul li a {
+            color: white;
+            text-decoration: none;
+            font-size: 15px;
+        }
+
+        .menu ul li a:hover { color: #3498db; }
+
+        .menu ul li a.active { color: #3498db; font-weight: bold; }
+
+        .main { flex: 1; display: flex; flex-direction: column; }
+
+        .header {
+            background-color: #2c3e50;
+            color: white;
+            text-align: center;
+            padding: 0;
+        }
+
+        .header img {
+            width: 100%;
+            max-height: 250px;
+            object-fit: cover;
+            display: block;
+        }
+
+        .header-text {
+            padding: 20px;
+            font-size: 28px;
+            font-weight: bold;
+        }
+
+        .content { flex: 1; padding: 30px; }
+
+        .content h2 {
+            color: #2c3e50;
+            border-bottom: 2px solid #3498db;
+            padding-bottom: 8px;
+            margin-bottom: 15px;
+        }
+
+        .content p {
+            line-height: 1.7;
+            margin-bottom: 10px;
+            color: #444;
+        }
+
+        /* Seções de contato */
+        .secao {
+            margin-bottom: 35px;
+        }
+
+        .secao p { font-size: 15px; }
+
+        .secao a {
+            color: #25d366;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .secao a:hover { text-decoration: underline; }
+
+        /* Mapa */
+        .mapa iframe {
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            display: block;
+        }
+
+        /* Formulário */
+        .formulario-contato label {
+            display: block;
+            margin-bottom: 4px;
+            font-weight: bold;
+            font-size: 14px;
+            color: #333;
+        }
+
+        .formulario-contato input[type="text"],
+        .formulario-contato input[type="email"],
+        .formulario-contato textarea {
+            width: 100%;
+            max-width: 500px;
+            padding: 9px 12px;
+            margin-bottom: 15px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            font-size: 14px;
+            font-family: Arial, sans-serif;
+        }
+
+        .formulario-contato textarea {
+            height: 130px;
+            resize: vertical;
+        }
+
+        .formulario-contato input:focus,
+        .formulario-contato textarea:focus {
+            outline: none;
+            border-color: #3498db;
+        }
+
+        .btn-group { display: flex; gap: 10px; }
+
+        .btn-grupo button[type="submit"] {
+            background-color: #2c3e50;
+            color: white;
+            border: none;
+            padding: 10px 24px;
+            cursor: pointer;
+            border-radius: 4px;
+            font-size: 14px;
+        }
+
+        .btn-grupo button[type="reset"] {
+            background-color: #aaa;
+            color: white;
+            border: none;
+            padding: 10px 24px;
+            cursor: pointer;
+            border-radius: 4px;
+            font-size: 14px;
+        }
+
+        .btn-enviar {
+            background-color: #2c3e50;
+            color: white;
+            border: none;
+            padding: 10px 24px;
+            cursor: pointer;
+            border-radius: 4px;
+            font-size: 14px;
+        }
+
+        .btn-limpar {
+            background-color: #aaa;
+            color: white;
+            border: none;
+            padding: 10px 24px;
+            cursor: pointer;
+            border-radius: 4px;
+            font-size: 14px;
+        }
+
+        .btn-enviar:hover, .btn-limpar:hover { opacity: 0.85; }
+
+        .footer {
+            background-color: #2c3e50;
+            color: #ccc;
+            padding: 15px;
+            text-align: center;
+            font-size: 13px;
+        }
+    </style>
+</head>
+<body>
+    <div class="wrapper">
+
+        <!-- Menu lateral padrão -->
+        <div class="menu">
+            <h3>Navegação</h3>
+            <ul>
+                <li><a href="index.html">Página Principal</a></li>
+                <li><a href="sobre.html">Sobre a Clínica</a></li>
+                <li><a href="horarios.html">Horário de Atendimento</a></li>
+                <li><a href="contato.html" class="active">Contato</a></li>
+            </ul>
+        </div>
+
+        <!-- Área principal -->
+        <div class="main">
+
+            <!-- Header com imagem -->
+            <div class="header">
+                <img src="img/header_contato.jpg" alt="Contato">
+                <div class="header-text">Contato</div>
+            </div>
+
+            <!-- Conteúdo -->
+            <div class="content">
+
+                <!-- Telefones -->
+                <div class="secao">
+                    <h2>Telefones de Contato</h2>
+                    <p>📱 <strong>Celular:</strong> (11) 99999-0000</p>
+                    <p>💬 <strong>WhatsApp:</strong>
+                        <a href="https://wa.me/5511999990000" target="_blank">(11) 99999-0000 — Clique para chamar no WhatsApp</a>
+                    </p>
+                    <p>📞 <strong>Fixo:</strong> (11) 3333-0000</p>
+                </div>
+
+                <!-- Endereço -->
+                <div class="secao">
+                    <h2>Endereço</h2>
+                    <p>📍 <strong>Rua das Flores, 123</strong> — Sala 45</p>
+                    <p>Bairro Centro — São Paulo / SP</p>
+                    <p>CEP: 01000-000</p>
+                    <p>🕐 Funcionamento: Seg a Sex das 08h às 19h | Sáb das 08h às 18h</p>
+                </div>
+
+                <!-- Google Maps -->
+                <div class="secao mapa">
+                    <h2>Como Chegar</h2>
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3657.1974413845743!2d-46.65604368444516!3d-23.554652867697637!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94ce59c8da0aa315%3A0xd59f9431f2c9776a!2sAv.%20Paulista%2C%20S%C3%A3o%20Paulo%20-%20SP!5e0!3m2!1spt-BR!2sbr!4v1680000000000"
+                        width="600"
+                        height="320"
+                        allowfullscreen=""
+                        loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade"
+                        title="Localização da Clínica Saúde & Vida">
+                    </iframe>
+                </div>
+
+                <!-- Formulário de contato -->
+                <div class="secao formulario-contato">
+                    <h2>Formulário de Contato</h2>
+                    <form name="contato" onsubmit="alert('Mensagem enviada com sucesso! Entraremos em contato em breve.'); return false;" method="post">
+
+                        <label for="nome">Nome:</label>
+                        <input type="text" id="nome" name="nome" placeholder="Seu nome completo" required />
+
+                        <label for="email">E-mail:</label>
+                        <input type="email" id="email" name="email" placeholder="seuemail@exemplo.com" required />
+
+                        <label for="assunto">Assunto:</label>
+                        <input type="text" id="assunto" name="assunto" placeholder="Ex: Agendamento de consulta" required />
+
+                        <label for="mensagem">Mensagem:</label>
+                        <textarea id="mensagem" name="mensagem" placeholder="Digite sua mensagem aqui..." required></textarea>
+
+                        <div class="btn-group">
+                            <button type="submit" class="btn-enviar">Enviar</button>
+                            <button type="reset" class="btn-limpar">Limpar</button>
+                        </div>
+
+                    </form>
+                </div>
+
+            </div>
+
+            <!-- Footer padrão -->
+            <div class="footer">
+                &copy; 2026 - Clínica Saúde &amp; Vida — Rua das Flores, 123 — São Paulo/SP — (11) 99999-0000
+            </div>
+
+        </div>
+    </div>
+</body>
+</html>
