@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clínica Saúde & Vida - Sobre a Clínica</title>
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+
+        body { font-family: Arial, sans-serif; }
+
+        .wrapper { display: flex; min-height: 100vh; }
+
+        .menu {
+            width: 200px;
+            background-color: #2c3e50;
+            color: white;
+            padding: 20px;
+        }
+
+        .menu h3 {
+            font-size: 14px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 15px;
+            color: #aaa;
+        }
+
+        .menu ul { list-style: none; }
+
+        .menu ul li { margin-bottom: 10px; }
+
+        .menu ul li a {
+            color: white;
+            text-decoration: none;
+            font-size: 15px;
+        }
+
+        .menu ul li a:hover { color: #3498db; }
+
+        .menu ul li a.active { color: #3498db; font-weight: bold; }
+
+        .main { flex: 1; display: flex; flex-direction: column; }
+
+        .header {
+            background-color: #2c3e50;
+            color: white;
+            text-align: center;
+            padding: 0;
+        }
+
+        .header img {
+            width: 100%;
+            max-height: 250px;
+            object-fit: cover;
+            display: block;
+        }
+
+        .header-text {
+            padding: 20px;
+            font-size: 28px;
+            font-weight: bold;
+        }
+
+        .content { flex: 1; padding: 30px; }
+
+        .content h2 {
+            color: #2c3e50;
+            border-bottom: 2px solid #3498db;
+            padding-bottom: 8px;
+            margin-bottom: 15px;
+        }
+
+        .content h3 {
+            color: #2c3e50;
+            margin: 20px 0 8px 0;
+        }
+
+        .content p {
+            line-height: 1.7;
+            margin-bottom: 15px;
+            color: #444;
+        }
+
+        .content ul {
+            margin: 10px 0 15px 25px;
+            color: #444;
+            line-height: 1.8;
+        }
+
+        .destaque {
+            background-color: #eaf4fb;
+            border-left: 4px solid #3498db;
+            padding: 15px 20px;
+            margin: 20px 0;
+            border-radius: 4px;
+        }
+
+        .footer {
+            background-color: #2c3e50;
+            color: #ccc;
+            padding: 15px;
+            text-align: center;
+            font-size: 13px;
+        }
+    </style>
+</head>
+<body>
+    <div class="wrapper">
+
+        <!-- Menu lateral padrão -->
+        <div class="menu">
+            <h3>Navegação</h3>
+            <ul>
+                <li><a href="index.html">Página Principal</a></li>
+                <li><a href="sobre.html" class="active">Sobre a Clínica</a></li>
+                <li><a href="horarios.html">Horário de Atendimento</a></li>
+                <li><a href="contato.html">Contato</a></li>
+            </ul>
+        </div>
+
+        <!-- Área principal -->
+        <div class="main">
+
+            <!-- Header com imagem -->
+            <div class="header">
+                <img src="img/header_sobre.jpg" alt="Sobre a Clínica">
+                <div class="header-text">Sobre a Clínica</div>
+            </div>
+
+            <!-- Conteúdo -->
+            <div class="content">
+
+                <h2>Nossa História</h2>
+
+                <p>
+                    Fundada em <strong>2010</strong>, a Clínica Saúde &amp; Vida nasceu do sonho de oferecer
+                    atendimento médico de excelência para a comunidade de São Paulo. Ao longo de mais de
+                    <strong>15 anos</strong>, construímos uma trajetória pautada pela confiança, ética e dedicação
+                    aos nossos pacientes.
+                </p>
+
+                <p>
+                    Nossa clínica surgiu da iniciativa de um grupo de médicos especializados que acreditavam
+                    que um atendimento humanizado faz diferença na recuperação e qualidade de vida dos pacientes.
+                </p>
+
+                <div class="destaque">
+                    <strong>Missão:</strong> Proporcionar saúde e bem-estar com excelência, respeito e dedicação.<br>
+                    <strong>Visão:</strong> Ser referência em saúde multidisciplinar no estado de São Paulo.<br>
+                    <strong>Valores:</strong> Ética, humanização, qualidade e inovação.
+                </div>
+
+                <h2>Nossa Equipe</h2>
+
+                <p>
+                    Contamos com uma equipe de <strong>mais de 20 profissionais</strong> de saúde especializados,
+                    entre médicos, psicólogos, oftalmologistas e pediatras. Todos comprometidos com a saúde
+                    e o bem-estar de cada paciente atendido.
+                </p>
+
+                <h3>Especialidades</h3>
+                <ul>
+                    <li>🩺 <strong>Clínica Geral</strong> — Atendimento generalista e triagem</li>
+                    <li>🧠 <strong>Psicologia</strong> — Saúde mental e acompanhamento terapêutico</li>
+                    <li>👶 <strong>Pediatria</strong> — Cuidados especializados para crianças e adolescentes</li>
+                    <li>👁️ <strong>Oftalmologia</strong> — Saúde ocular e prescrição de óculos</li>
+                </ul>
+
+                <h2>Estrutura</h2>
+
+                <p>
+                    Nossa clínica conta com instalações modernas e confortáveis, incluindo salas de espera
+                    climatizadas, consultórios equipados com tecnologia de ponta, laboratório próprio
+                    para exames e acessibilidade total para pacientes com mobilidade reduzida.
+                </p>
+
+                <p>
+                    Aceitamos os principais planos de saúde: <em>Unimed, Bradesco Saúde, SulAmérica,
+                    Amil, Hapvida</em> e muitos outros. Consulte-nos para verificar seu plano.
+                </p>
+
+            </div>
+
+            <!-- Footer padrão -->
+            <div class="footer">
+                &copy; 2026 - Clínica Saúde &amp; Vida — Rua das Flores, 123 — São Paulo/SP — (11) 99999-0000
+            </div>
+
+        </div>
+    </div>
+</body>
+</html>
